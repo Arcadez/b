@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galería - Examen PW1</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>Examen PW1 2do Parcial</h1>
+        <nav>
+            <button id="menu-toggle" class="menu-toggle">Menú</button>
+
+            <div id="nav-menu" class="nav-menu">
+                <a href="index.html">Home</a>
+                <a href="Gallery.html" class="active">Gallery</a>
+                <a href="https://www.google.com.mx" target="_blank">Google</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <div class="gallery-grid">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/CETI_Logo.png" alt="Imagen de galería">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/CETI_Logo.png" alt="Imagen de galería">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/CETI_Logo.png" alt="Imagen de galería">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/CETI_Logo.png" alt="Imagen de galería">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/CETI_Logo.png" alt="Imagen de galería">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/CETI_Logo.png" alt="Imagen de galería">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/CETI_Logo.png" alt="Imagen de galería">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/CETI_Logo.png" alt="Imagen de galería">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/CETI_Logo.png" alt="Imagen de galería">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/CETI_Logo.png" alt="Imagen de galería">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/CETI_Logo.png" alt="Imagen de galería">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/CETI_Logo.png" alt="Imagen de galería">
+        </div>
+    </main>
+
+    <footer>
+        <div class="developer-info">
+            <p>Hecho por: <span class="data">Ulises Olguin Garay </span></p>
+            <p>Fecha: <span class="data">24/10/2025</span></p>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('menu-toggle').addEventListener('click', function() {
+            document.getElementById('nav-menu').classList.toggle('active');
+        });
+    </script>
+
+</body>
+</html>

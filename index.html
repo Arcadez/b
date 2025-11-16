@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Examen PW1 2do Parcial</title>
+    
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+
+    <header>
+        <h1>Examen PW1 2do Parcial</h1>
+        <nav>
+            <button id="menu-toggle" class="menu-toggle">Menú</button>
+            <div id="nav-menu" class="nav-menu">
+                <a href="index.html" class="active">Home</a>
+                <a href="Gallery.html">Gallery</a>
+                <a href="https://www.google.com.mx" target="_blank">Google</a>
+            </div>
+        </nav>
+    </header>
+
+    <div id="overlay" class="overlay"></div>
+
+    <main>
+        <div class="content-index">
+            <div class="logo-container">
+                <a href="https://www.ceti.mx" target="_blank">
+                    <img src="Imagenes/logo-ceti.png" alt="Logo CETI" class="logo-ceti">
+                </a>
+            </div>
+            
+            <div class="student-data">
+                <p>Nombre: <span class="data">Olguin Garay Ulises</span></p>
+                <p>Registro: <span class="data">22300248</span></p>
+                <p>Carrera: <span class="data">Desarrollo de Software</span></p>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer-index">
+        </footer>
+
+    <script>
+        const menuToggle = document.getElementById('menu-toggle');
+        const navMenu = document.getElementById('nav-menu');
+        const overlay = document.getElementById('overlay');
+
+        function toggleMenu() {
+            navMenu.classList.toggle('active');
+            overlay.classList.toggle('active');
+        }
+        menuToggle.addEventListener('click', toggleMenu);
+        overlay.addEventListener('click', toggleMenu);
+    </script>
+
+</body>
+</html>
